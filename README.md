@@ -23,5 +23,10 @@
 ## Math
 |  |
 | ------- |
+| [0326-power-of-three](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
