@@ -7,7 +7,7 @@
 | Difficulty | Number of Questions |
 |------------|--------------------:|
 | 🟢 Easy     | 4 |
-| 🟡 Medium   | 0 |
+| 🟡 Medium   | 3 |
 | 🔴 Hard     | 0 |
 | **Total**   | **4** |
 
@@ -15,8 +15,8 @@
 
 | Language | Number of Questions |
 |----------|--------------------:|
-| C        | 2 |
-| C++      | 2 |
+| C        | 0 |
+| C++      | 7|
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
