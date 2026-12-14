@@ -26,6 +26,7 @@
 | [0007-reverse-integer](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -47,4 +48,28 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0069-sqrtx) |
+## Array
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
