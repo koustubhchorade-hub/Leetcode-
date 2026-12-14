@@ -9,7 +9,7 @@
 | 🟢 Easy     | 4 |
 | 🟡 Medium   | 3 |
 | 🔴 Hard     | 0 |
-| **Total**   | **4** |
+| **Total**   | **7** |
 
 ### 💻 Languages Used
 
