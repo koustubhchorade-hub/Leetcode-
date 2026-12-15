@@ -28,6 +28,7 @@
 | [0069-sqrtx](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Recursion
@@ -72,4 +73,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
