@@ -30,6 +30,7 @@
 | [0231-power-of-two](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0326-power-of-three) |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Recursion
 |  |
@@ -77,4 +78,28 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
