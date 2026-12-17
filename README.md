@@ -54,6 +54,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
 ## Enumeration
 |  |
 | ------- |
@@ -102,4 +103,8 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0365-water-and-jug-problem) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
