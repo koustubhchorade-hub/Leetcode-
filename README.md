@@ -54,6 +54,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0027-remove-element) |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
 ## Enumeration
@@ -108,5 +109,6 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
