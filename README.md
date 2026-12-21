@@ -58,6 +58,7 @@
 | [0088-merge-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 ## Enumeration
 |  |
 | ------- |
@@ -113,8 +114,10 @@
 | [0027-remove-element](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0088-merge-sorted-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
