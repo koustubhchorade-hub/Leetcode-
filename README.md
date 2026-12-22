@@ -56,6 +56,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
@@ -120,4 +121,8 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
