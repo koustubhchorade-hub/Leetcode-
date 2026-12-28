@@ -115,6 +115,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -146,5 +147,6 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0125-valid-palindrome) |
 | [0709-to-lower-case](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0709-to-lower-case) |
 <!---LeetCode Topics End-->
