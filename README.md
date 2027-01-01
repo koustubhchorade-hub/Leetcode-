@@ -25,6 +25,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0231-power-of-two) |
@@ -41,6 +42,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0231-power-of-two) |
 ## Binary Search
 |  |
@@ -149,10 +151,15 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0014-longest-common-prefix) |
+| [0067-add-binary](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0125-valid-palindrome) |
 | [0709-to-lower-case](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0709-to-lower-case) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/koustubhchorade-hub/Leetcode-/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
